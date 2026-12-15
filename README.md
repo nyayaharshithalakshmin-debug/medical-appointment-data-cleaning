@@ -36,8 +36,14 @@ The dataset contains medical appointment records with information about patients
 - `Cleaned_Medical_Appointment.csv` – Cleaned dataset.
 - `Screenshots/` – Screenshots of the project and outputs.
 
-## Outcome
-Completed the data cleaning and preprocessing process using Python. The dataset is prepared for the next stage, Exploratory Data Analysis (EDA).
+### Summary of Changes
 
-## Future Scope
-Perform Exploratory Data Analysis to identify patterns and factors associated with missed medical appointments.
+- Checked the dataset for missing values and duplicate records.
+- Standardized column names and text values.
+- Converted date columns into a consistent datetime format.
+- Checked for invalid age values and date inconsistencies.
+- Removed unnecessary columns where applicable.
+- Exported the cleaned dataset as a CSV file.
+- Uploaded the Python notebook, cleaned dataset, and project screenshots to GitHub.
+
+
